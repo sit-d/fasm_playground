@@ -6469,6 +6469,7 @@ segment main use32
   include '..\..\assemble.inc'
   include '..\..\exprcalc.inc'
   include '..\..\formats.inc'
+  include '..\..\__reloc.inc'
   include '..\..\x86_64.inc'
   include '..\..\avx.inc'
 

@@ -387,6 +387,7 @@ first_segment_top = $ - first_segment
 
 include '..\assemble.inc'
 include '..\formats.inc'
+include '..\__reloc.inc'
 include '..\x86_64.inc'
 include '..\avx.inc'
 
